@@ -2,7 +2,6 @@ package ProjectViolet.main;
 
 import javax.swing.JFrame;
 
-import ProjectViolet.main.GamePanel;
 
 public class MainGame {
     public static void main(String[] args) throws Exception {
