@@ -1,20 +1,14 @@
 package ProjectViolet.main;
 // import Project_Escapeade.tile.TileManager;
-import ProjectViolet.tile.TileManager;
-//import Project_Escapeade.main.KeyHandler;
-
-
-import javax.swing.JPanel;
-//import javax.swing.JFrame;
 import java.awt.Color;
 import java.awt.Dimension;
 import java.awt.Graphics;
 import java.awt.Graphics2D;
-//import java.awt.RenderingHints.Key;
-//import java.awt.event.KeyEvent;
-//import java.awt.event.KeyListener;
+
+import javax.swing.JPanel;
 
 import ProjectViolet.entity.Player;
+import ProjectViolet.tile.TileManager;
 
 
 
